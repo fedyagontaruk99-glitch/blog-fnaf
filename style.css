@@ -1,0 +1,72 @@
+body{
+    margin:0 ;
+}
+
+.logo{height: 100px;
+}
+.header{background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    padding: 20px;
+display: flex;
+align-items: center;
+justify-content:space-between ;
+transition: 1s;
+position: sticky;
+top: 0;
+width: 100%;
+
+}
+.link{color: blue;
+text-decoration: none;
+
+}
+.link:hover{color: #833AB4;}
+
+
+
+.posts{
+    padding-top: 50px;
+}
+
+.post{
+background-color: dimgray;
+max-width: 600px;
+display: flex;
+align-items: center;
+padding: 20px;
+margin: 0 auto;
+margin-bottom: 20px;
+}
+.post:hover{background-color: darkseagreen;}
+.post-image{
+    width: 150px;
+    height: 150px;
+     object-fit: cover;
+     border-radius: 10px;
+}
+.post-info{padding: 20px;}
+
+.post-warepper{
+max-width: 800px;
+margin: 0 auto;
+padding-top: 80px;
+padding-bottom: 80px;
+}
+
+.post-pct{width: 100%;
+border-bottom: 20px;}
+
+.footer{
+background-color: black;
+color: azure;
+justify-content: space-between;
+align-items: center;
+padding: 30px;
+}
+.mimic{width: 600px;
+height: 600px;} img{
+    max-width: 100%;
+}
+@media(max-width:450px){
+    .logo {display: none;}
+}
